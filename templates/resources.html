@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Resources</h2>
+<a href="/add_resource" class="btn btn-primary mb-2">Add Resource</a>
+
+<table class="table table-bordered">
+<tr>
+    <th>Name</th>
+    <th>Type</th>
+</tr>
+
+{% for r in resources %}
+<tr>
+    <td>{{ r.name }}</td>
+    <td>{{ r.type }}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+{% endblock %}

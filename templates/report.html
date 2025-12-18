@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Resource Utilisation Report</h2>
+
+<table class="table table-bordered">
+<tr>
+    <th>Resource</th>
+    <th>Total Hours Used</th>
+    <th>Number of Bookings</th>
+</tr>
+
+{% for d in data %}
+<tr>
+    <td>{{ d.resource }}</td>
+    <td>{{ d.hours }}</td>
+    <td>{{ d.upcoming }}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+{% endblock %}

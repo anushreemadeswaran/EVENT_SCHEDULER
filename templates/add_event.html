@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Add Event</h2>
+
+<form method="post">
+    <input class="form-control mb-2" name="title" placeholder="Event Title" required>
+    <input class="form-control mb-2" type="datetime-local" name="start" required>
+    <input class="form-control mb-2" type="datetime-local" name="end" required>
+    <textarea class="form-control mb-2" name="description" placeholder="Description"></textarea>
+    <button class="btn btn-success">Save</button>
+</form>
+
+{% endblock %}
